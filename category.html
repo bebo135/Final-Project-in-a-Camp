@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+
+       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>category Page</title>
+</head>
+
+<body class="overflow-x-hidden">
+
+    <!-- Start header  -->
+    <header>
+        <div class="header-top bg-[#000000] text-center  ">
+            <p class="text-white p-1"> Sign up and get 20% off to your first order. <span class=" lg:text-xl text-md"><a
+                        class="border-b-2" href="signup.html">Sing Up Now</a></span>
+            </p>
+        </div>
+        <div class="header-down navbar">
+            <nav class="flex  gap-4 items-center justify-between lg:justify-center my-2">
+                <div class="md:hidden flex items-center "  >
+                  <div  role="button" class="btn btn-ghost btn-circle">
+                    <button id="hamburgerButton" class="text-gray-500 hover:text-gray-700 focus:outline-none lg:hidden block">
+            
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" /> </svg>
+                    </button>
+                  </div>
+                  <ul
+                   
+                    class="menu menu-sm  rounded-box z-1 mt-3 w-52 p-1 shadow  " class="md:hidden hidden bg-white shadow-lg" id="mobileMenu">
+                   <li><a href="prodcut.html" target="_blank">Shop</a></li>
+                    <li><a href="category.html" target="_blank">On Sale</a></li>
+                    <li><a href="prodcut.html" target="_blank">New Arrivals</a></li>
+                    <li><a href="pay.html" target="_blank">Brands</a></li>
+                    <li><a href="cart.html" target="_blank">Cart Design</a></li>
+                  </ul>
+                </div>
+               <div >
+  </div>
+                <a href="#" class="logo font-extrabold text-2xl hidden lg:block ">SHOP.Co</a>
+                <ul class="lg:flex gap-8 items-center  hidden lg:block   ">
+                   <li><a href="prodcut.html" target="_blank">Shop</a></li>
+                    <li><a href="category.html" target="_blank">On Sale</a></li>
+                    <li><a href="prodcut.html" target="_blank">New Arrivals</a></li>
+                    <li><a href="pay.html" target="_blank">Brands</a></li>
+                    <li><a href="cart.html" target="_blank">Cart Design</a></li>   
+                </ul>
+                <div class="search hidden lg:flex justify-center items-center  bg-gray-100 mx-8 flex rounded-4xl   ">
+                    <svg class="text-gray-500 mx-2" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        viewBox="0 0 24 24">
+                        <path fill="currentColor"
+                            d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5l-1.5 1.5l-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16A6.5 6.5 0 0 1 3 9.5A6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14S14 12 14 9.5S12 5 9.5 5" />
+                    </svg>
+                  
+                   
+                    <input type="search" name="search" placeholder="Search For products..."
+                        class="rouded-4xl p-3 bg-gary-100 w-75 lg:block hidden">
+                </div>
+                <div class="icons flex flex-row-reverse gap-4  ">
+                    <div class="cart-icon relative cursor-pointer" id="cart-icon">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 48 48">
+                            <g fill="none">
+                                <path d="M39 32H13L8 12h36z" />
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="4" d="M3 6h3.5L8 12m0 0l5 20h26l5-20z" />
+                                <circle cx="13" cy="39" r="3" stroke="currentColor" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="4" />
+                                <circle cx="39" cy="39" r="3" stroke="currentColor" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="4" />
+                            </g>
+                        </svg>
+                     <span class="cart-count absolute flex justify-center items-center font-[12px] -top-[15px] -left-[10px] bg-[#191918] text-white rounded-full w-[20px] h-[20px]" id="cart-count">0</span>
+
+                    </div>
+      
+                    <button id="userButton"  href="#loginModal">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                            <path fill="currentColor" d="M16 10c0 2.21-1.79 4-4 4s-4-1.79-4-4s1.79-4 4-4s4 1.79 4 4" />
+                            <path fill="currentColor" fill-rule="evenodd"
+                                d="M12 24c6.63 0 12-5.37 12-12S18.63 0 12 0S0 5.37 0 12s5.37 12 12 12m6.27-2.96C21.13 19.05 23 15.75 23 12c0-6.08-4.92-11-11-11S1 5.92 1 12c0 3.75 1.87 7.05 4.73 9.04C6.435 19.72 8.71 16 12 16s5.56 3.72 6.27 5.04"
+                                clip-rule="evenodd" />
+                        </svg>
+                    </button>
+
+                </div>
+            </nav>
+        </div>
+    </header>
+   
+
+    </div>
+    <!-- End header -->
+    <!-- Start -->
+    <ol class="flex gap-4 my-4">
+        <li><a href="index.html" target="_blank" class="flex justify-center items-center">Home
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 1024 1024">
+                    <path fill="currentColor"
+                        d="M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512L340.864 831.872a30.59 30.59 0 0 0 0 42.752a29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z" />
+                </svg>
+            </a>
+        </li>
+
+
+        <li><a href="#" class="flex justify-center items-center">Casual</a></li>
+    </ol>
+    <div class="lg:flex gap-4 grid grid-cols-1">
+
+        <div class="sidebar lg:w-1/6  border-x-2  border-t-2 border-gray-300 rounded-4xl overflow-hidden mx-2 px-4 pt-4  pb-54"
+            id="sidebar">
+            <div class="profile  flex justify-between">
+                <div class="text">
+
+                    <h3>Filters</h3>
+                </div>
+                <div class="icons">
+                    <img src="Frame.png" alt="">
+                </div>
+            </div>
+            <hr class="text-gray-300 my-4">
+            <ul class="ul-sidebar">
+                <li class="mb-2 active  flex justify-between">
+                    <a href="/" class="m-r-10">T-shirt</a>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="24" viewBox="0 0 12 24">
+                        <defs>
+                            <path id="SVG1pzpbdYY" fill="currentColor"
+                                d="m7.588 12.43l-1.061 1.06L.748 7.713a.996.996 0 0 1 0-1.413L6.527.52l1.06 1.06l-5.424 5.425z" />
+                        </defs>
+                        <use fill-rule="evenodd" href="#SVG1pzpbdYY" transform="rotate(-180 5.02 9.505)" />
+                    </svg>
+                </li>
+                <li class="mb-2 active  flex justify-between">
+                    <a href="/" class="m-r-10">Shorts</a>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="24" viewBox="0 0 12 24">
+                        <defs>
+                            <path id="SVG1pzpbdYY" fill="currentColor"
+                                d="m7.588 12.43l-1.061 1.06L.748 7.713a.996.996 0 0 1 0-1.413L6.527.52l1.06 1.06l-5.424 5.425z" />
+                        </defs>
+                        <use fill-rule="evenodd" href="#SVG1pzpbdYY" transform="rotate(-180 5.02 9.505)" />
+                    </svg>
+                </li>
+                <li class="mb-2 active  flex justify-between">
+                    <a href="/" class="m-r-10">Shirts</a>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="24" viewBox="0 0 12 24">
+                        <defs>
+                            <path id="SVG1pzpbdYY" fill="currentColor"
+                                d="m7.588 12.43l-1.061 1.06L.748 7.713a.996.996 0 0 1 0-1.413L6.527.52l1.06 1.06l-5.424 5.425z" />
+                        </defs>
+                        <use fill-rule="evenodd" href="#SVG1pzpbdYY" transform="rotate(-180 5.02 9.505)" />
+                    </svg>
+                </li>
+                <li class="mb-2 active  flex justify-between">
+                    <a href="/" class="m-r-10">Hoodie</a>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="24" viewBox="0 0 12 24">
+                        <defs>
+                            <path id="SVG1pzpbdYY" fill="currentColor"
+                                d="m7.588 12.43l-1.061 1.06L.748 7.713a.996.996 0 0 1 0-1.413L6.527.52l1.06 1.06l-5.424 5.425z" />
+                        </defs>
+                        <use fill-rule="evenodd" href="#SVG1pzpbdYY" transform="rotate(-180 5.02 9.505)" />
+                    </svg>
+                </li>
+                <li class="mb-2 active  flex justify-between">
+                    <a href="/" class="m-r-10">Jeans</a>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="24" viewBox="0 0 12 24">
+                        <defs>
+                            <path id="SVG1pzpbdYY" fill="currentColor"
+                                d="m7.588 12.43l-1.061 1.06L.748 7.713a.996.996 0 0 1 0-1.413L6.527.52l1.06 1.06l-5.424 5.425z" />
+                        </defs>
+                        <use fill-rule="evenodd" href="#SVG1pzpbdYY" transform="rotate(-180 5.02 9.505)" />
+                    </svg>
+                </li>
+
+
+
+
+
+
+            </ul>
+            <hr class="text-gray-300 my-4">
+            <div class="price">
+                <div class="arrow flex justify-between items-center">
+                    <div class="text">
+
+                        <p class="font-bold text-2xl">Price</p>
+                    </div>
+                    <div class="svg">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 1024 1024">
+                            <path fill="currentColor"
+                                d="M104.704 685.248a64 64 0 0 0 90.496 0l316.8-316.8l316.8 316.8a64 64 0 0 0 90.496-90.496L557.248 232.704a64 64 0 0 0-90.496 0L104.704 594.752a64 64 0 0 0 0 90.496" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="img my-4">
+
+                    <img src="Group 7(1).png" alt="">
+                </div>
+            </div>
+            <hr class="text-gray-300 my-4">
+            <div class="colors">
+                <div class="arrow flex justify-between items-center">
+                    <div class="text">
+
+                        <p class="font-bold text-2xl">Colors</p>
+                    </div>
+                    <div class="svg">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 1024 1024">
+                            <path fill="currentColor"
+                                d="M104.704 685.248a64 64 0 0 0 90.496 0l316.8-316.8l316.8 316.8a64 64 0 0 0 90.496-90.496L557.248 232.704a64 64 0 0 0-90.496 0L104.704 594.752a64 64 0 0 0 0 90.496" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="colors grid grid-cols-5 gap-2 my-4 ">
+                    <span class="px-4 py-2 w-8 h-8  rounded-full bg-green-500 "></span>
+                    <span class="px-4 py-2 w-8 h-8  rounded-full bg-red-500 "></span>
+                    <span class="px-4 py-2 w-8 h-8  rounded-full bg-yellow-500 "></span>
+                    <span class="px-4 py-2 w-8 h-8  rounded-full bg-orange-500 "></span>
+                    <span class="p-2  w-8 h-8  rounded-full  flex justify-center items-center bg-blue-500"><img
+                            src="Vector(6).png" alt=""></span>
+                </div>
+                <div class=" olors grid grid-cols-5 gap-2 my-4">
+
+                    <span class="px-4 py-2 w-8 h-8  rounded-full  bg-pink-500 "></span>
+                    <span class="px-4 py-2 w-8 h-8  rounded-full  bg-pink-950 "></span>
+                    <span class="px-4 py-2 w-8 h-8 rounded-full  bg-zinc-500 "></span>
+                    <span class="px-4 py-2 w-8 h-8 rounded-full  bg-white border"></span>
+                    <span class="px-4 py-2 w-8 h-8 rounded-full  bg-[#000]"></span>
+
+                </div>
+            </div>
+            <hr class="text-gray-300 my-4">
+            <div class="btns">
+                <div class="arrow flex justify-between items-center">
+                    <div class="text">
+
+                        <p class="font-bold text-2xl">Size</p>
+                    </div>
+                    <div class="svg">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 1024 1024">
+                            <path fill="currentColor"
+                                d="M104.704 685.248a64 64 0 0 0 90.496 0l316.8-316.8l316.8 316.8a64 64 0 0 0 90.496-90.496L557.248 232.704a64 64 0 0 0-90.496 0L104.704 594.752a64 64 0 0 0 0 90.496" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="btn grid grid-cols-2 gap-4 my-4">
+                    <button
+                        class="rounded-4xl px-4 py-2 bg-gray-200 text-gray-500 hover:bg-[#191919] hover:text-white">XX-Small</button>
+                    <button
+                        class="rounded-4xl px-4 py-2 bg-gray-200 text-gray-500 hover:bg-[#191919] hover:text-white">X-Small</button>
+                    <button
+                        class="rounded-4xl px-4 py-2 bg-gray-200 text-gray-500 hover:bg-[#191919] hover:text-white">Small</button>
+                    <button
+                        class="rounded-4xl px-4 py-2 bg-gray-200 text-gray-500 hover:bg-[#191919] hover:text-white">Medium</button>
+                    <button
+                        class="rounded-4xl px-4 py-2 bg-gray-200 text-gray-500 hover:bg-[#191919] hover:text-white">Large</button>
+                    <button
+                        class="rounded-4xl px-4 py-2 bg-gray-200 text-gray-500 hover:bg-[#191919] hover:text-white">X-Large</button>
+                    <button
+                        class="rounded-4xl px-4 py-2 bg-gray-200 text-gray-500 hover:bg-[#191919] hover:text-white">XX-Large</button>
+                    <button
+                        class="rounded-4xl px-4 py-2 bg-gray-200 text-gray-500 hover:bg-[#191919] hover:text-white">3X-Large</button>
+                    <button
+                        class="rounded-4xl px-4 py-2 bg-gray-200 text-gray-500 hover:bg-[#191919] hover:text-white">4X-Large</button>
+
+                </div>
+            </div>
+            <hr class="text-gray-300 my-4">
+
+            <div class="time">
+                <div class="arrow flex justify-between items-center">
+                    <div class="text">
+
+                        <p class="font-bold text-2xl">Dress Style</p>
+                    </div>
+                    <div class="svg">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 1024 1024">
+                            <path fill="currentColor"
+                                d="M104.704 685.248a64 64 0 0 0 90.496 0l316.8-316.8l316.8 316.8a64 64 0 0 0 90.496-90.496L557.248 232.704a64 64 0 0 0-90.496 0L104.704 594.752a64 64 0 0 0 0 90.496" />
+                        </svg>
+                    </div>
+                </div>
+                <ul class="ul">
+                    <li class="mb-2 active  flex justify-between">
+                        <a href="/" class="m-r-10">Casual</a>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="24" viewBox="0 0 12 24">
+                            <defs>
+                                <path id="SVG1pzpbdYY" fill="currentColor"
+                                    d="m7.588 12.43l-1.061 1.06L.748 7.713a.996.996 0 0 1 0-1.413L6.527.52l1.06 1.06l-5.424 5.425z" />
+                            </defs>
+                            <use fill-rule="evenodd" href="#SVG1pzpbdYY" transform="rotate(-180 5.02 9.505)" />
+                        </svg>
+                    </li>
+                    <li class="mb-2 active  flex justify-between">
+                        <a href="/" class="m-r-10">Formal</a>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="24" viewBox="0 0 12 24">
+                            <defs>
+                                <path id="SVG1pzpbdYY" fill="currentColor"
+                                    d="m7.588 12.43l-1.061 1.06L.748 7.713a.996.996 0 0 1 0-1.413L6.527.52l1.06 1.06l-5.424 5.425z" />
+                            </defs>
+                            <use fill-rule="evenodd" href="#SVG1pzpbdYY" transform="rotate(-180 5.02 9.505)" />
+                        </svg>
+                    </li>
+                    <li class="mb-2 active  flex justify-between">
+                        <a href="/" class="m-r-10">Party</a>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="24" viewBox="0 0 12 24">
+                            <defs>
+                                <path id="SVG1pzpbdYY" fill="currentColor"
+                                    d="m7.588 12.43l-1.061 1.06L.748 7.713a.996.996 0 0 1 0-1.413L6.527.52l1.06 1.06l-5.424 5.425z" />
+                            </defs>
+                            <use fill-rule="evenodd" href="#SVG1pzpbdYY" transform="rotate(-180 5.02 9.505)" />
+                        </svg>
+                    </li>
+                    <li class="mb-2 active  flex justify-between">
+                        <a href="/" class="m-r-10">Gym</a>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="24" viewBox="0 0 12 24">
+                            <defs>
+                                <path id="SVG1pzpbdYY" fill="currentColor"
+                                    d="m7.588 12.43l-1.061 1.06L.748 7.713a.996.996 0 0 1 0-1.413L6.527.52l1.06 1.06l-5.424 5.425z" />
+                            </defs>
+                            <use fill-rule="evenodd" href="#SVG1pzpbdYY" transform="rotate(-180 5.02 9.505)" />
+                        </svg>
+                    </li>
+
+
+
+
+
+
+
+                </ul>
+                <div class="btun my-4 flex justify-center">
+                    <button
+                        class="rounded-4xl cursor-pointer px-12 py-2 bg-gray-200 text-gray-500 hover:bg-[#191919] hover:text-white">Apply
+                        Filter</button>
+                </div>
+
+            </div>
+            <hr class="text-gray-300 my-4">
+
+        </div>
+        <div class="content w-5/6">
+            <div class="pro flex-col gap-4 lg:flex lg:justify-between">
+                <div class="text   gap-2 flex lg:justify-between">
+                    <p class="font-bold lg:text-4xl text-md">Casual</p>
+                </div>
+                <div class="write  flex-col lg:flex items-center">
+                    <div class="info flex gap-2 items-center">
+
+                        <p class="lg:text-md text-sm text-gray-300">Showing 1-10 of 100 Products </p>
+                        <p class="lg:text-md text-sm text-gray-300">Sort by : </p>
+                        <p class="lg:text-lg text-sm text-gray-950">Most Popular </p>
+                    </div>
+                    <div class="svg hidden lg:block">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                            <path fill="currentColor" fill-rule="evenodd" d="m6 7l6 6l6-6l2 2l-8 8l-8-8z" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+            <div class="div ">
+                <!-- Start Porducts  -->
+                <section class="view border-b border-gray-300 mb-4">
+                    <div class="holder my-4  grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-2">
+                        <div class="box prodcut my-2">
+                            <img class="rounded-4xl" src="image 8(3).png" alt="">
+                            <p class="font-bold">Gradient Graphic T-shirt</p>
+                            <div class="stars flex gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <span class="text-gray-500 text-sm">4/5</span>
+                            </div>
+                            <span class="text-2xl font-bold">$145</span>
+                                                                                                                                                          <div class="">
+
+                </div>
+
+                        </div>
+                        <div class="box prodcut my-2">
+                            <img class="rounded-4xl" src="image 9(3).png" alt="">
+                            <p class="font-bold">Polo With Tipping Details </p>
+                            <div class="stars flex gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <span class="text-gray-500 text-sm">4/5</span>
+                            </div>
+                            <span class="text-2xl font-bold">$180</span>
+                                                                                                                              <div class="">
+
+                </div>
+
+                        </div>
+                        <div class="box prodcut my-2">
+                            <img class="rounded-4xl" src="image 10(3).png" alt="">
+                            <p class="font-bold">Black Striped T-shirt</p>
+                            <div class="stars flex gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <span class="text-gray-500 text-sm">5.0/5</span>
+                            </div>
+                            <div class="span grid  grid-cols-1  md:flex lg:flex   gap-2">
+                                <span class="text-2xl font-bold">$120</span>
+                                <span
+                                    class="text-2xl font-bold text-gray-400 line-through decoration-gray-400">$150</span>
+                                <span class="text-red-800 bg-red-200 px-5 text-center rounded-4xl lg:block hidden">
+                                    -30%</span>
+                            </div>
+                                                                                                                <div class="">
+
+                </div>
+                        </div>
+                        <div class="box prodcut my-2">
+                            <img class="rounded-4xl" src="image 8.png" alt="">
+                            <p class="font-bold">Skinny Fit Jeans</p>
+                            <div class="stars flex gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <span class="text-gray-500 text-sm">3/5</span>
+                            </div>
+                            <div class="span grid  grid-cols-1  md:flex lg:flex   gap-2">
+                                <span class="text-2xl font-bold">$240</span>
+                                <span
+                                    class="text-2xl font-bold text-gray-400 line-through decoration-gray-400">$260</span>
+                                <span class="text-red-800 bg-red-200 px-5 text-center rounded-4xl lg:block hidden">
+                                    -40%</span>
+                            </div>
+                                        <!-- <span class="text-2xl font-bold">$180</span> -->
+                                                                                                  <div class="">
+
+                </div>
+                        </div>
+                        <div class="box prodcut  my-2">
+                            <img class="rounded-4xl" src="image 9(1).png" alt="">
+                            <p class="font-bold">Checkered Shirt</p>
+                            <div class="stars flex gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <span class="text-gray-500 text-sm">4/5</span>
+                            </div>
+                            <span class="text-2xl font-bold">$180</span>
+                                                                                                  <div class="">
+
+                </div>
+
+                        </div>
+                        <div class="box prodcut my-2">
+                            <img class="rounded-4xl" src="image 10(2).png" alt="">
+                            <p class="font-bold">Sleeve Striped T-shirt</p>
+                            <div class="stars flex gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <span class="text-gray-500 text-sm">4/5</span>
+                            </div>
+                            <div class="span grid  grid-cols-1  md:flex lg:flex   gap-2 ">
+                                <span class="text-2xl font-bold">$130</span>
+                                <span
+                                    class="text-2xl font-bold text-gray-400 line-through decoration-gray-400">$160</span>
+                                <span class="text-red-800 bg-red-200 px-5 text-center rounded-4xl lg:block hidden">
+                                    -30%</span>
+                            </div>
+                                                                                   <div class="">
+
+                </div>
+                        </div>
+
+                        <div class="box prodcut">
+                            <img class="rounded-4xl" src="image 7(6).png" alt="">
+                            <p class="font-bold">Vertical Striped Shirt</p>
+                            <div class="stars flex gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <span class="text-gray-500 text-sm">5.0/5</span>
+                            </div>
+                            <div class="span grid  grid-cols-1  md:flex lg:flex   gap-2 ">
+                                <span class="text-2xl font-bold">$211</span>
+                                <span
+                                    class="text-2xl font-bold text-gray-400 line-through decoration-gray-400">$232</span>
+                                <span class="text-red-800 bg-red-200 px-5 text-center rounded-4xl lg:block hidden">
+                                    -20%</span>
+                            </div>
+                                                                    <div class="">
+
+                </div>
+                        </div>
+                        <div class="box prodcut my-2">
+                            <img class="rounded-4xl" src="image 8(5).png" alt="">
+                            <p class="font-bold">Courage Graphic T-shirt</p>
+                            <div class="stars flex gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <span class="text-gray-500 text-sm">4.0/5</span>
+                            </div>
+                            <span class="text-2xl font-bold">$145</span>
+                                                    <div class="">
+
+                </div>
+
+
+                        </div>
+                        <div class="box prodcut my-2">
+                            <img class="rounded-4xl" src="image 9(5).png" alt="">
+                            <p class="font-bold">Loose Fit Bermuda Shorts</p>
+                            <div class="stars flex gap-2">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 128 128">
+                                    <path fill="#fdd835"
+                                        d="m68.05 7.23l13.46 30.7a7.05 7.05 0 0 0 5.82 4.19l32.79 2.94c3.71.54 5.19 5.09 2.5 7.71l-24.7 20.75c-2 1.68-2.91 4.32-2.36 6.87l7.18 33.61c.63 3.69-3.24 6.51-6.56 4.76L67.56 102a7.03 7.03 0 0 0-7.12 0l-28.62 16.75c-3.31 1.74-7.19-1.07-6.56-4.76l7.18-33.61c.54-2.55-.36-5.19-2.36-6.87L5.37 52.78c-2.68-2.61-1.2-7.17 2.5-7.71l32.79-2.94a7.05 7.05 0 0 0 5.82-4.19l13.46-30.7c1.67-3.36 6.45-3.36 8.11-.01" />
+                                    <path fill="#ffff8d"
+                                        d="m67.07 39.77l-2.28-22.62c-.09-1.26-.35-3.42 1.67-3.42c1.6 0 2.47 3.33 2.47 3.33l6.84 18.16c2.58 6.91 1.52 9.28-.97 10.68c-2.86 1.6-7.08.35-7.73-6.13" />
+                                    <path fill="#f4b400"
+                                        d="M95.28 71.51L114.9 56.2c.97-.81 2.72-2.1 1.32-3.57c-1.11-1.16-4.11.51-4.11.51l-17.17 6.71c-5.12 1.77-8.52 4.39-8.82 7.69c-.39 4.4 3.56 7.79 9.16 3.97" />
+                                </svg>
+                                <span class="text-gray-500 text-sm">3/5</span>
+                            </div>
+                            <span class="text-2xl font-bold">$80</span>
+                                   <div class="">
+
+                </div>
+
+                        </div>
+                    </div>
+
+
+                </section>
+                <div class="btuos flex justify-between">
+                    <div class="ao my-8 mx-2">
+
+                        <button
+                            class="rounded-4xl px-4 py-2 flex cursor-pointer justify-center gap-8 items-center bg-gray-200 text-gray-500 hover:bg-[#191919] hover:text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+                                <path fill="currentColor" fill-rule="evenodd"
+                                    d="M5.841 5.28a.75.75 0 0 0-1.06-1.06L1.53 7.47L1 8l.53.53l3.25 3.25a.75.75 0 0 0 1.061-1.06l-1.97-1.97H14.25a.75.75 0 0 0 0-1.5H3.871z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                            Previous
+                        </button>
+                    </div>
+                    <div class="div flex gap-2 items-center jusitfy-center ">
+                        <span class="bg-gray-200 px-4  w-6 h-8 rounded-xl flex justify-center items-center  ">1</span>
+
+                        <span>2</span>
+                        <span>3</span>
+                        <span>.....</span>
+                        <span>4</span>
+                        <span>5</span>
+                        <span>6</span>
+                    </div>
+                    <div class="arrow1 flex justify-center items-center my-8">
+                        <button
+                            class="rounded-4xl px-4 py-2 flex cursor-pointer justify-center gap-8 items-center bg-gray-200 text-gray-500 hover:bg-[#191919] hover:text-white">Next
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+                                <path fill="currentColor" fill-rule="evenodd"
+                                    d="M10.159 10.72a.75.75 0 1 0 1.06 1.06l3.25-3.25L15 8l-.53-.53l-3.25-3.25a.75.75 0 0 0-1.061 1.06l1.97 1.97H1.75a.75.75 0 1 0 0 1.5h10.379z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                        </button>
+                    </div>
+
+
+
+
+                </div>
+                <!-- End Porducts  -->
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+  <div id="loginModal" class="fixed inset-0 bg-gray-200 bg-opacity-50 flex items-center justify-center hidden">
+        <div class="bg-white rounded-lg shadow-xl w-full max-w-md p-6 mx-4">
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="text-2xl font-bold text-gray-800">Log in</h2>
+                <button id="closeModal"  class="text-gray-500 hover:text-gray-700">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+            </div>
+            
+            <form class="space-y-4">
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Address Email</label>
+                    <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-500 focus:border-gray-500 transition" placeholder="example@email.com">
+                </div>
+                
+                <div>
+                    <label for="password" class="block text-sm font-medium text-gray-700 mb-1">Password</label>
+                    <input type="password" id="password" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-500 focus:border-gray-500 transition" placeholder="****">
+                </div>
+                
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center">
+                        <input type="checkbox" id="remember" class="h-4 w-4 text-gray-600 focus:ring-gray-500 border-gray-300 rounded">
+                        <label for="remember" class="mr-2 block text-sm text-gray-700">Remind me</label>
+                    </div>
+                    
+                    <a href="#" class="text-sm text-gray-600 hover:text-gray-800">Forget Your Password?</a>
+                </div>
+                
+                <button type="submit" class="w-full bg-[#000] text-white py-2 px-4 rounded-lg hover:bg-[#191918] focus:outline-none focus:ring-2 focus:ring-[#191915] focus:ring-offset-2 transition font-medium">
+                   Log in
+                </button>
+                
+                <div class="text-center text-sm text-gray-600">
+        Don't You Have an Account?!<a href="signup.html" class="text-gray-600 hover:text-gray-800 font-medium">Register Now</a>
+                </div>
+            </form>
+        </div>
+    </div>
+         <!-- Start Content  -->
+        <section class="content ">
+            <div class="holder bg-[#000] rounded-2xl  flex-col justify-between lg:grid grid-cols-2  ">
+                <div class="box ml-4 p-8">
+                    <p class="uppercase text-4xl text-white font-bold">stay upto date about</p>
+                    <p class="uppercase text-4xl text-white font-bold">our latest offers</p>
+                </div>
+                <div class="box flex flex-col">
+                    <div class="rounded-4xl bg-white m-4 w-96 p-4 flex gap-4">
+                        <svg class="text-gray-300" xmlns="http://www.w3.org/2000/svg" width="26" height="26"
+                            viewBox="0 0 26 26">
+                            <path fill="currentColor"
+                                d="M23 4H3C1.3 4 0 5.3 0 7v12c0 1.7 1.3 3 3 3h20c1.7 0 3-1.3 3-3V7c0-1.7-1.3-3-3-3m.8 15.4L16 13.8l-3 2l-3.1-2l-7.7 5.6l6.3-6.5l-7.7-6L13 13.5L25.1 7l-7.6 6z" />
+                        </svg>
+                        <input type="email" name="email" placeholder="Enter your email address">
+                    </div>
+                    <input class="rounded-4xl bg-white m-4 w-96 p-4 cursor-pointer" type="button" name="email"
+                        value="Subscribe to Newsletter">
+                </div>
+            </div>
+        </section>
+        <!-- End Content  -->
+        <!-- Start Footer  -->
+        <footer>
+            <div
+                class="holder grid grid-cols-1 lg:grid-cols-2 gap-4 justify-between border-b-2 border-gray-300 md:flex">
+                <div class="box p-8">
+
+                    <div class="text my-4 ">
+                        <p class="font-bold text-4xl uppercase my-2">shop.co </p>
+                        <p class="text-gray-500 text-sm mt-8">We have clothes that suits your style end</p>
+                        <p class="text-gray-500 text-sm my-2">Which you're proud to wear. From</p>
+                        <p class="text-gray-500 text-sm my-2">Women to men.</p>
+                    </div>
+                    <div class="icons flex gap-4 my-8  ">
+                        <div class="p-2 rounded-full bg-[#eee] hover:bg-[#ccc]">
+                               <a href="https://x.com/" target="_blank">
+
+                                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 14 14">
+                                       <path fill="currentColor"
+                                           d="M7 0c3.87 0 7 3.13 7 7s-3.13 7-7 7s-7-3.13-7-7s3.13-7 7-7M5.72 10.69c3.1 0 4.8-2.57 4.8-4.8v-.22c.33-.24.62-.54.84-.88c-.3.13-.63.22-.97.27c.35-.21.62-.54.74-.93c-.33.19-.69.33-1.07.41c-.31-.33-.75-.53-1.23-.53c-.93 0-1.69.76-1.69 1.69c0 .13.01.26.05.38c-1.4-.07-2.65-.74-3.48-1.76c-.14.25-.23.54-.23.85c0 .58.3 1.1.75 1.4c-.28 0-.54-.08-.76-.21v.02c0 .82.58 1.5 1.35 1.66c-.14.04-.29.06-.44.06c-.11 0-.21-.01-.32-.03c.21.67.84 1.16 1.57 1.17c-.58.45-1.31.72-2.1.72c-.14 0-.27 0-.4-.02c.74.48 1.63.76 2.58.76"
+                                           class="cls-1" />
+                                   </svg>
+                               </a>
+                        </div>
+                        <div class="p-2 rounded-full bg-[#eee] hover:bg-[#ccc]">
+                             <a href="https://www.facebook.com/" target="_blank">
+
+                                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                     <path fill="currentColor"
+                                         d="M12 2.04c-5.5 0-10 4.49-10 10.02c0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89c1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02" />
+                                 </svg>
+                             </a>
+                        </div>
+                        <div class="p-2 rounded-full bg-[#eee] hover:bg-[#ccc]">
+                <a href="https://www.instagram.com/">
+    
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                        <path fill="currentColor"
+                            d="M13.61 12.243a1.6 1.6 0 1 1-1.56-1.63a1.62 1.62 0 0 1 1.56 1.63" />
+                        <path fill="currentColor"
+                            d="M14.763 7.233H9.338a2.024 2.024 0 0 0-2.024 2.024v5.547a2.024 2.024 0 0 0 2.024 2.024h5.425a2.024 2.024 0 0 0 2.024-2.024V9.267a2.026 2.026 0 0 0-2.024-2.034m-2.713 7.723a2.703 2.703 0 1 1 2.642-2.703a2.67 2.67 0 0 1-2.642 2.703m2.936-5.405a.496.496 0 0 1-.496-.506a.506.506 0 1 1 1.012 0a.496.496 0 0 1-.557.506z" />
+                        <path fill="currentColor"
+                            d="M12.05 2a10 10 0 1 0-.1 20a10 10 0 0 0 .1-20m6.073 12.702a3.39 3.39 0 0 1-3.41 3.411H9.389a3.39 3.39 0 0 1-3.411-3.41V9.378a3.39 3.39 0 0 1 3.41-3.411h5.325a3.39 3.39 0 0 1 3.41 3.41z" />
+                    </svg>
+                         </a>
+                        </div>
+                        <div class="p-2 rounded-full bg-[#eee] hover:bg-[#ccc]">
+                        <a href="https://github.com/" target="_blank">
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                <path fill="currentColor"
+                                    d="M5.884 18.653c-.3-.2-.558-.455-.86-.816a51 51 0 0 1-.466-.579c-.463-.575-.755-.841-1.056-.95a1 1 0 1 1 .675-1.882c.752.27 1.261.735 1.947 1.588c-.094-.117.34.427.433.539c.19.227.33.365.44.438c.204.137.588.196 1.15.14c.024-.382.094-.753.202-1.095c-2.968-.726-4.648-2.64-4.648-6.396c0-1.24.37-2.356 1.058-3.292c-.218-.894-.185-1.975.302-3.192a1 1 0 0 1 .63-.582c.081-.024.127-.035.208-.047c.803-.124 1.937.17 3.415 1.096a11.7 11.7 0 0 1 2.687-.308c.912 0 1.819.104 2.684.308c1.477-.933 2.614-1.227 3.422-1.096q.128.02.218.05a1 1 0 0 1 .616.58c.487 1.216.52 2.296.302 3.19c.691.936 1.058 2.045 1.058 3.293c0 3.757-1.674 5.665-4.642 6.392c.125.415.19.878.19 1.38c0 .665-.002 1.299-.007 2.01c0 .19-.002.394-.005.706a1 1 0 0 1-.018 1.958c-1.14.227-1.984-.532-1.984-1.525l.002-.447l.005-.705c.005-.707.008-1.337.008-1.997c0-.697-.184-1.152-.426-1.361c-.661-.57-.326-1.654.541-1.751c2.966-.333 4.336-1.482 4.336-4.66c0-.955-.312-1.744-.913-2.404A1 1 0 0 1 17.2 6.19c.166-.414.236-.957.095-1.614l-.01.003c-.491.139-1.11.44-1.858.949a1 1 0 0 1-.833.135a9.6 9.6 0 0 0-2.592-.349c-.89 0-1.772.118-2.592.35a1 1 0 0 1-.829-.134c-.753-.507-1.374-.807-1.87-.947c-.143.653-.072 1.194.093 1.607a1 1 0 0 1-.189 1.045c-.597.655-.913 1.458-.913 2.404c0 3.172 1.371 4.328 4.322 4.66c.865.097 1.202 1.177.545 1.748c-.193.168-.43.732-.43 1.364v3.15c0 .985-.834 1.725-1.96 1.528a1 1 0 0 1-.04-1.962v-.99c-.91.061-1.661-.088-2.254-.485" />
+                            </svg>
+                        </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="box p-8">
+                    <p class="uppercase text-2xl my-4">help</p>
+                    <ul>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Customer Support</a></li>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Delivery Details</a></li>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Terms & Conditions</a></li>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="box p-8">
+                    <p class="uppercase text-2xl my-4">faq </p>
+                    <ul>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Account</a></li>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Manage Deliveries</a></li>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Orders</a></li>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Payments</a></li>
+                    </ul>
+                </div>
+                <div class="box p-8">
+                    <p class="uppercase text-2xl my-4">resources</p>
+                    <ul>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Free eBooks</a></li>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Development Tutorial</a></li>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">How to - Blog</a></li>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Youtube playlist</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="holl  justify-between flex-col  lg:grid grid-cols-2 ">
+                <div class="text my-4">
+                    <p class="text-gray-500"> Shop.co &copy; 2000-2023, All Right Reserved</p>
+                </div>
+                <div class="icons flex gap-4 ">
+                    <div class="px-2 my-4 flex justify-center items-center rounded-2xl bg-[#eee]"><img
+                            src="Visa(1).png" alt=""></div>
+                    <div class="px-2 my-4 flex justify-center items-center rounded-2xl bg-[#eee]"><img
+                            src="Mastercard.png" alt=""></div>
+                    <div class="px-2 my-4 flex justify-center items-center rounded-2xl bg-[#eee]"><img src="Paypal.png"
+                            alt=""></div>
+                    <div class="px-2 my-4 flex justify-center items-center rounded-2xl bg-[#eee]"><img src=" Pay.png"
+                            alt=""></div>
+                    <div class="px-2 my-4 flex justify-center items-center rounded-2xl bg-[#eee]"><img src="Badge.png"
+                            alt=""></div>
+                </div>
+            </div>
+        </footer>
+        <!-- End Footer  -->
+
+
+
+     <script>
+
+        const userButton = document.getElementById('userButton');
+        const loginModal = document.getElementById('loginModal');
+        const closeModal = document.getElementById('closeModal');
+
+        userButton.addEventListener('click', () => {
+            loginModal.classList.remove('hidden');
+        });
+
+        closeModal.addEventListener('click', () => {
+            loginModal.classList.add('hidden');
+        });
+
+       
+        loginModal.addEventListener('click', (e) => {
+            if (e.target === loginModal) {
+                loginModal.classList.add('hidden');
+            }
+        });
+    </script>
+         <script >
+         
+        function initMenu() {
+            const hamburgerButton = document.getElementById('hamburgerButton');
+            const mobileMenu = document.getElementById('mobileMenu');
+            
+            if (!hamburgerButton || !mobileMenu) {
+                console.error('العناصر غير موجودة! تأكد من:');
+                console.log('1- أن الـ IDs مطابقة تماماً');
+                console.log('2- أن العناصر موجودة في الـ HTML');
+                console.log('3- أن السكريبت يعمل بعد تحميل العناصر');
+return;
+            }
+            
+            hamburgerButton.addEventListener('click', function(e) {
+                e.stopPropagation();
+                mobileMenu.classList.toggle('hidden');
+                hamburgerButton.innerHTML = mobileMenu.classList.contains('hidden') 
+                    ? ' <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" /> </svg>' 
+                    : ' <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" /> </svg>' ;
+            });
+            
+            document.addEventListener('click', function(e) {
+                if (!mobileMenu.contains(e.target) && e.target !== hamburgerButton) {
+                    mobileMenu.classList.add('hidden');
+                    hamburgerButton.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" /> </svg>';
+                }
+            });
+        }
+        
+        // ننتظر تحميل الصفحة بالكامل
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initMenu);
+        } else {
+            initMenu();
+        }
+    
+        </script>
+   
+</body>
+
+</html>

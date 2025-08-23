@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+
+       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Cart Page</title>
+</head>
+
+<body class="overflow-x-hidden">
+ 
+    <!-- Start header  -->
+    <header>
+        <div class="header-top bg-[#000000] text-center  ">
+            <p class="text-white p-1"> Sign up and get 20% off to your first order. <span class=" lg:text-xl text-md"><a
+                        class="border-b-2" href="signup.html">Sing Up Now</a></span>
+            </p>
+        </div>
+        <div class="header-down navbar">
+            <nav class="flex  gap-4 items-center justify-between lg:justify-center my-2">
+                <div class="md:hidden flex items-center "  >
+                  <div  role="button" class="btn btn-ghost btn-circle">
+                    <button id="hamburgerButton" class="text-gray-500 hover:text-gray-700 focus:outline-none lg:hidden block">
+            
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" /> </svg>
+                    </button>
+                  </div>
+                  <ul
+                   
+                    class="menu menu-sm  rounded-box z-1 mt-3 w-52 p-1 shadow  " class="md:hidden hidden bg-white shadow-lg" id="mobileMenu">
+                   <li><a href="prodcut.html" target="_blank">Shop</a></li>
+                    <li><a href="category.html" target="_blank">On Sale</a></li>
+                    <li><a href="prodcut.html" target="_blank">New Arrivals</a></li>
+                    <li><a href="pay.html" target="_blank">Brands</a></li>
+                    <li><a href="cart.html" target="_blank">Cart Design</a></li>
+                  </ul>
+                </div>
+               <div >
+  </div>
+                <a href="#" class="logo font-extrabold text-2xl hidden lg:block ">SHOP.Co</a>
+                <ul class="lg:flex gap-8 items-center  hidden lg:block   ">
+                   <li><a href="prodcut.html" target="_blank">Shop</a></li>
+                    <li><a href="category.html" target="_blank">On Sale</a></li>
+                    <li><a href="prodcut.html">New Arrivals</a></li>
+                    <li><a href="pay.html" target="_blank">Brands</a></li>
+                    <li><a href="cart.html" target="_blank">Cart Design</a></li>   
+                </ul>
+                <div class="search hidden lg:flex justify-center items-center  bg-gray-100 mx-8 flex rounded-4xl   ">
+                    <svg class="text-gray-500 mx-2" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        viewBox="0 0 24 24">
+                        <path fill="currentColor"
+                            d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5l-1.5 1.5l-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16A6.5 6.5 0 0 1 3 9.5A6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14S14 12 14 9.5S12 5 9.5 5" />
+                    </svg>
+                  
+                   
+                    <input type="search" name="search" placeholder="Search For products..."
+                        class="rouded-4xl p-3 bg-gary-100 w-75 lg:block hidden">
+                </div>
+                <div class="icons flex flex-row-reverse gap-4  ">
+                    <div class="cart-icon relative cursor-pointer" id="cart-icon">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 48 48">
+                            <g fill="none">
+                                <path d="M39 32H13L8 12h36z" />
+                                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="4" d="M3 6h3.5L8 12m0 0l5 20h26l5-20z" />
+                                <circle cx="13" cy="39" r="3" stroke="currentColor" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="4" />
+                                <circle cx="39" cy="39" r="3" stroke="currentColor" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="4" />
+                            </g>
+                        </svg>
+                     <span class="cart-count absolute flex justify-center items-center font-[12px] -top-[15px] -left-[10px] bg-[#191918] text-white rounded-full w-[20px] h-[20px]" id="cart-count">0</span>
+
+                    </div>
+      
+                    <button id="userButton"  href="#loginModal">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                            <path fill="currentColor" d="M16 10c0 2.21-1.79 4-4 4s-4-1.79-4-4s1.79-4 4-4s4 1.79 4 4" />
+                            <path fill="currentColor" fill-rule="evenodd"
+                                d="M12 24c6.63 0 12-5.37 12-12S18.63 0 12 0S0 5.37 0 12s5.37 12 12 12m6.27-2.96C21.13 19.05 23 15.75 23 12c0-6.08-4.92-11-11-11S1 5.92 1 12c0 3.75 1.87 7.05 4.73 9.04C6.435 19.72 8.71 16 12 16s5.56 3.72 6.27 5.04"
+                                clip-rule="evenodd" />
+                        </svg>
+                    </button>
+
+                </div>
+            </nav>
+        </div>
+    </header>
+   
+ 
+    <!-- End header -->
+
+    <ol class="flex gap-4 my-4">
+        <li><a href="index.html"  target="_blank"class="flex justify-center items-center">Home
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 1024 1024">
+                    <path fill="currentColor"
+                        d="M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512L340.864 831.872a30.59 30.59 0 0 0 0 42.752a29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z" />
+                </svg>
+            </a>
+        </li>
+
+
+        <li><a href="#" target="_blank" class="flex justify-center items-center">Cart</a></li>
+    </ol>
+    <h2 class="font-bold text-4xl uppercase">your cart</h2>
+    <hr class="text-gray-300 my-4">
+    <section class="my-4 lg:flex gap-4 justify-center grid grid-cols-1 ">
+        <div class="holder grid grid-cols-1 gap-4">
+            <div class="box flex bg-gary-100 border border-gray-300 px-6  py-2 mx-2">
+
+                <div class="img"> <img class="rounded-4xl w-2/3" src="image 8(3).png" alt=""></div>
+                <div class="text -ml-[50px] my-6">
+                    <p class="font-bold">Gradient Graphic T-shirt</p>
+                    <p class="text-lg">Size: <span class="text-gray-400">Large</span></p>
+                    <p class="text-lg">Color: <span class="text-gray-400">white</span></p>
+                    <span class="text-2xl font-bold">$145</span>
+                </div>
+                <div class="del flex flex-col items-center gap-12 justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 512 512">
+                        <path fill="#597b91"
+                            d="M424.08 69H321V38.684C321 19.289 305.415 4 286.021 4H225.98C206.584 4 191 19.289 191 38.684V69H87.92C81.535 69 76 74.262 76 80.646v45.691C76 132.722 81.535 138 87.92 138h12.056c-.021.512.024 1.026.024 1.543v334.065C100 493.706 116.229 510 136.327 510h239.347C395.771 510 412 493.706 412 473.608V139.543c0-.518.046-1.031.024-1.543h12.056c6.384 0 11.92-5.278 11.92-11.662V80.646C436 74.262 430.465 69 424.08 69M226 39h60v30h-60z" />
+                        <path fill="#2b3b47"
+                            d="M412.063 165.593H99.937v-26.05h312.127v26.05zM183.328 448.375V215.288a7.2 7.2 0 0 0-7.2-7.2H165.88a7.2 7.2 0 0 0-7.2 7.2v233.088a7.2 7.2 0 0 0 7.2 7.2h10.248a7.2 7.2 0 0 0 7.2-7.201m84.996 0V215.288a7.2 7.2 0 0 0-7.2-7.2h-10.248a7.2 7.2 0 0 0-7.2 7.2v233.088a7.2 7.2 0 0 0 7.2 7.2h10.248a7.2 7.2 0 0 0 7.2-7.201m84.997 0V215.288a7.2 7.2 0 0 0-7.2-7.2h-10.248a7.2 7.2 0 0 0-7.2 7.2v233.088a7.2 7.2 0 0 0 7.2 7.2h10.248a7.2 7.2 0 0 0 7.2-7.201" />
+                    </svg>
+                    <span class="flex ">
+                         
+                        <div class="btn">
+                            <button class="p-2 cursor-pointer   bg-[#191917] text-white font-bold">-</button>
+                        </div>
+                        <div class="btn">
+                            <button class="p-2 cursor-pointer bg-[#191917] text-white font-bold">1</button>
+                        </div>
+                        <div class="btn">
+                            <button class="p-2 cursor-pointer  bg-[#191917] text-white font-bold">+</button>
+                        </div>
+                        </span>
+
+                </div>
+
+            </div>
+            <div class="box flex bg-gary-100 border border-gray-300 px-6  py-2 mx-2">
+
+                <div class="img"> <img class="rounded-4xl w-2/3" src="image 7(6).png" alt=""></div>
+                <div class="text -ml-[50px] my-6">
+                    <p class="font-bold">Checkered T-shirt</p>
+                    <p class="text-lg">Size: <span class="text-gray-400">Medium</span></p>
+                    <p class="text-lg">Color: <span class="text-gray-400">Green</span></p>
+                    <span class="text-2xl font-bold">$175</span>
+                </div>
+                <div class="del flex flex-col items-center gap-12 justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 512 512">
+                        <path fill="#597b91"
+                            d="M424.08 69H321V38.684C321 19.289 305.415 4 286.021 4H225.98C206.584 4 191 19.289 191 38.684V69H87.92C81.535 69 76 74.262 76 80.646v45.691C76 132.722 81.535 138 87.92 138h12.056c-.021.512.024 1.026.024 1.543v334.065C100 493.706 116.229 510 136.327 510h239.347C395.771 510 412 493.706 412 473.608V139.543c0-.518.046-1.031.024-1.543h12.056c6.384 0 11.92-5.278 11.92-11.662V80.646C436 74.262 430.465 69 424.08 69M226 39h60v30h-60z" />
+                        <path fill="#2b3b47"
+                            d="M412.063 165.593H99.937v-26.05h312.127v26.05zM183.328 448.375V215.288a7.2 7.2 0 0 0-7.2-7.2H165.88a7.2 7.2 0 0 0-7.2 7.2v233.088a7.2 7.2 0 0 0 7.2 7.2h10.248a7.2 7.2 0 0 0 7.2-7.201m84.996 0V215.288a7.2 7.2 0 0 0-7.2-7.2h-10.248a7.2 7.2 0 0 0-7.2 7.2v233.088a7.2 7.2 0 0 0 7.2 7.2h10.248a7.2 7.2 0 0 0 7.2-7.201m84.997 0V215.288a7.2 7.2 0 0 0-7.2-7.2h-10.248a7.2 7.2 0 0 0-7.2 7.2v233.088a7.2 7.2 0 0 0 7.2 7.2h10.248a7.2 7.2 0 0 0 7.2-7.201" />
+                    </svg>
+   <span class="flex ">
+                         
+                        <div class="btn">
+                            <button class="p-2 cursor-pointer   bg-[#191917] text-white font-bold">-</button>
+                        </div>
+                        <div class="btn">
+                            <button class="p-2 cursor-pointer bg-[#191917] text-white font-bold">1</button>
+                        </div>
+                        <div class="btn">
+                            <button class="p-2 cursor-pointer  bg-[#191917] text-white font-bold">+</button>
+                        </div>
+                        </span>
+                </div>
+
+            </div>
+            <div class="box flex bg-gary-100 border border-gray-300 px-6  py-2 mx-2">
+
+                <div class="img"> <img class="rounded-4xl w-2/3" src="image 7(3).png" alt=""></div>
+                <div class="text -ml-[50px] my-6">
+                    <p class="font-bold"> T-shirt</p>
+                    <p class="text-lg">Size: <span class="text-gray-400">X-Large</span></p>
+                    <p class="text-lg">Color: <span class="text-gray-400">blue</span></p>
+                    <span class="text-2xl font-bold">$125</span>
+                </div>
+                <div class="del flex flex-col items-center gap-12 justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 512 512">
+                        <path fill="#597b91"
+                            d="M424.08 69H321V38.684C321 19.289 305.415 4 286.021 4H225.98C206.584 4 191 19.289 191 38.684V69H87.92C81.535 69 76 74.262 76 80.646v45.691C76 132.722 81.535 138 87.92 138h12.056c-.021.512.024 1.026.024 1.543v334.065C100 493.706 116.229 510 136.327 510h239.347C395.771 510 412 493.706 412 473.608V139.543c0-.518.046-1.031.024-1.543h12.056c6.384 0 11.92-5.278 11.92-11.662V80.646C436 74.262 430.465 69 424.08 69M226 39h60v30h-60z" />
+                        <path fill="#2b3b47"
+                            d="M412.063 165.593H99.937v-26.05h312.127v26.05zM183.328 448.375V215.288a7.2 7.2 0 0 0-7.2-7.2H165.88a7.2 7.2 0 0 0-7.2 7.2v233.088a7.2 7.2 0 0 0 7.2 7.2h10.248a7.2 7.2 0 0 0 7.2-7.201m84.996 0V215.288a7.2 7.2 0 0 0-7.2-7.2h-10.248a7.2 7.2 0 0 0-7.2 7.2v233.088a7.2 7.2 0 0 0 7.2 7.2h10.248a7.2 7.2 0 0 0 7.2-7.201m84.997 0V215.288a7.2 7.2 0 0 0-7.2-7.2h-10.248a7.2 7.2 0 0 0-7.2 7.2v233.088a7.2 7.2 0 0 0 7.2 7.2h10.248a7.2 7.2 0 0 0 7.2-7.201" />
+                    </svg>
+   <span class="flex ">
+                         
+                        <div class="btn">
+                            <button class="p-2 cursor-pointer   bg-[#191917] text-white font-bold">-</button>
+                        </div>
+                        <div class="btn">
+                            <button class="p-2 cursor-pointer bg-[#191917] text-white font-bold">1</button>
+                        </div>
+                        <div class="btn">
+                            <button class="p-2 cursor-pointer  bg-[#191917] text-white font-bold">+</button>
+                        </div>
+                        </span>
+                </div>
+
+            </div>
+
+
+        </div>
+        <div class="holder border border-gray-300 rounded-2xl px-4 text-center ">
+            <h2 class="font-bold text-2xl">Order Summary</h2>
+            <div class="box flex flex-col  jusitfy-center">
+                <div class="boll flex justify-between">
+                    <p class="font-thin text-lg text-gray-400">Subtotal</p>
+                    <span>$565</span>
+                </div>
+                <div class="boll flex justify-between">
+                    <p class="font-thin text-lg text-gray-400">Discount(-20%)</p>
+                    <span>$565</span>
+                </div>
+                <div class="boll flex justify-between">
+                    <p class="font-thin text-lg text-gray-400">Delivery Fee</p>
+                    <span>$565</span>
+                </div>
+            </div>
+            <hr class="text-gray-300 my-8">
+            <div class="arrow flex justify-between items-center">
+                <div class="text">
+
+                    <p class="font-bold text-2xl">Total</p>
+                </div>
+                <div class="svg">
+                    <span>$467</span>
+                </div>
+            </div>
+            <div class="flex gap-2 items-center">
+                <input type="text" class="bg-gray-200 rounded-2xl p-2 h-10" placeholder="Add Promo Code">
+                <button
+                    class="rounded-4xl cursor-pointer cursor-pointer px-8 py-2 my-8 hover:bg-gray-200 hover:text-gray-500 bg-[#191919] text-white">Apply</button>
+            </div>
+
+            <div class="arrow1 flex justify-center items-center my-15">
+                <a href="pay.html" target="_blank">
+
+                    <button
+                        class="rounded-4xl cursor-pointer px-14 py-2 flex cursor-pointer justify-center gap-8 items-center hover:bg-gray-200 hover:text-gray-500 bg-[#191919] text-white">Go
+                        To Checkout
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+                            <path fill="currentColor" fill-rule="evenodd"
+                                d="M10.159 10.72a.75.75 0 1 0 1.06 1.06l3.25-3.25L15 8l-.53-.53l-3.25-3.25a.75.75 0 0 0-1.061 1.06l1.97 1.97H1.75a.75.75 0 1 0 0 1.5h10.379z"
+                                clip-rule="eve nodd" />
+                        </svg>
+                    </button>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+   <div id="loginModal" class="fixed inset-0 bg-gray-200 bg-opacity-50 flex items-center justify-center hidden">
+        <div class="bg-white rounded-lg shadow-xl w-full max-w-md p-6 mx-4">
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="text-2xl font-bold text-gray-800">Log in</h2>
+                <button id="closeModal"  class="text-gray-500 hover:text-gray-700">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+            </div>
+            
+            <form class="space-y-4">
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Address Email</label>
+                    <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-500 focus:border-gray-500 transition" placeholder="example@email.com">
+                </div>
+                
+                <div>
+                    <label for="password" class="block text-sm font-medium text-gray-700 mb-1">Password</label>
+                    <input type="password" id="password" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-500 focus:border-gray-500 transition" placeholder="****">
+                </div>
+                
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center">
+                        <input type="checkbox" id="remember" class="h-4 w-4 text-gray-600 focus:ring-gray-500 border-gray-300 rounded">
+                        <label for="remember" class="mr-2 block text-sm text-gray-700">Remind me</label>
+                    </div>
+                    
+                    <a href="#"  class="text-sm text-gray-600 hover:text-gray-800">Forget Your Password?</a>
+                </div>
+                
+                <button type="submit" class="w-full bg-[#000] text-white py-2 px-4 rounded-lg hover:bg-[#191918] focus:outline-none focus:ring-2 focus:ring-[#191915] focus:ring-offset-2 transition font-medium">
+                   Log in
+                </button>
+                
+                <div class="text-center text-sm text-gray-600">
+        Don't You Have an Account?!<a href="signup.html" class="text-gray-600 hover:text-gray-800 font-medium">Register Now</a>
+                </div>
+            </form>
+        </div>
+    </div>
+         <!-- Start Content  -->
+        <section class="content ">
+            <div class="holder bg-[#000] rounded-2xl  flex-col justify-between lg:grid grid-cols-2  ">
+                <div class="box ml-4 p-8">
+                    <p class="uppercase text-4xl text-white font-bold">stay upto date about</p>
+                    <p class="uppercase text-4xl text-white font-bold">our latest offers</p>
+                </div>
+                <div class="box flex flex-col">
+                    <div class="rounded-4xl bg-white m-4 w-96 p-4 flex gap-4">
+                        <svg class="text-gray-300" xmlns="http://www.w3.org/2000/svg" width="26" height="26"
+                            viewBox="0 0 26 26">
+                            <path fill="currentColor"
+                                d="M23 4H3C1.3 4 0 5.3 0 7v12c0 1.7 1.3 3 3 3h20c1.7 0 3-1.3 3-3V7c0-1.7-1.3-3-3-3m.8 15.4L16 13.8l-3 2l-3.1-2l-7.7 5.6l6.3-6.5l-7.7-6L13 13.5L25.1 7l-7.6 6z" />
+                        </svg>
+                        <input type="email" name="email" placeholder="Enter your email address">
+                    </div>
+                    <input class="rounded-4xl bg-white m-4 w-96 p-4 cursor-pointer" type="button" name="email"
+                        value="Subscribe to Newsletter">
+                </div>
+            </div>
+        </section>
+        <!-- End Content  -->
+        <!-- Start Footer  -->
+        <footer>
+            <div
+                class="holder grid grid-cols-1 lg:grid-cols-2 gap-4 justify-between border-b-2 border-gray-300 md:flex">
+                <div class="box p-8">
+
+                    <div class="text my-4 ">
+                        <p class="font-bold text-4xl uppercase my-2">shop.co </p>
+                        <p class="text-gray-500 text-sm mt-8">We have clothes that suits your style end</p>
+                        <p class="text-gray-500 text-sm my-2">Which you're proud to wear. From</p>
+                        <p class="text-gray-500 text-sm my-2">Women to men.</p>
+                    </div>
+                    <div class="icons flex gap-4 my-8  ">
+                        <div class="p-2 rounded-full bg-[#eee] hover:bg-[#ccc]">
+                               <a href="https://x.com/" target="_blank">
+
+                                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 14 14">
+                                       <path fill="currentColor"
+                                           d="M7 0c3.87 0 7 3.13 7 7s-3.13 7-7 7s-7-3.13-7-7s3.13-7 7-7M5.72 10.69c3.1 0 4.8-2.57 4.8-4.8v-.22c.33-.24.62-.54.84-.88c-.3.13-.63.22-.97.27c.35-.21.62-.54.74-.93c-.33.19-.69.33-1.07.41c-.31-.33-.75-.53-1.23-.53c-.93 0-1.69.76-1.69 1.69c0 .13.01.26.05.38c-1.4-.07-2.65-.74-3.48-1.76c-.14.25-.23.54-.23.85c0 .58.3 1.1.75 1.4c-.28 0-.54-.08-.76-.21v.02c0 .82.58 1.5 1.35 1.66c-.14.04-.29.06-.44.06c-.11 0-.21-.01-.32-.03c.21.67.84 1.16 1.57 1.17c-.58.45-1.31.72-2.1.72c-.14 0-.27 0-.4-.02c.74.48 1.63.76 2.58.76"
+                                           class="cls-1" />
+                                   </svg>
+                               </a>
+                        </div>
+                        <div class="p-2 rounded-full bg-[#eee] hover:bg-[#ccc]">
+                             <a href="https://www.facebook.com/" target="_blank">
+
+                                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                     <path fill="currentColor"
+                                         d="M12 2.04c-5.5 0-10 4.49-10 10.02c0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89c1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02" />
+                                 </svg>
+                             </a>
+                        </div>
+                        <div class="p-2 rounded-full bg-[#eee] hover:bg-[#ccc]">
+                <a href="https://www.instagram.com/ " target="_blank">
+    
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                        <path fill="currentColor"
+                            d="M13.61 12.243a1.6 1.6 0 1 1-1.56-1.63a1.62 1.62 0 0 1 1.56 1.63" />
+                        <path fill="currentColor"
+                            d="M14.763 7.233H9.338a2.024 2.024 0 0 0-2.024 2.024v5.547a2.024 2.024 0 0 0 2.024 2.024h5.425a2.024 2.024 0 0 0 2.024-2.024V9.267a2.026 2.026 0 0 0-2.024-2.034m-2.713 7.723a2.703 2.703 0 1 1 2.642-2.703a2.67 2.67 0 0 1-2.642 2.703m2.936-5.405a.496.496 0 0 1-.496-.506a.506.506 0 1 1 1.012 0a.496.496 0 0 1-.557.506z" />
+                        <path fill="currentColor"
+                            d="M12.05 2a10 10 0 1 0-.1 20a10 10 0 0 0 .1-20m6.073 12.702a3.39 3.39 0 0 1-3.41 3.411H9.389a3.39 3.39 0 0 1-3.411-3.41V9.378a3.39 3.39 0 0 1 3.41-3.411h5.325a3.39 3.39 0 0 1 3.41 3.41z" />
+                    </svg>
+                         </a>
+                        </div>
+                        <div class="p-2 rounded-full bg-[#eee] hover:bg-[#ccc]">
+                        <a href="https://github.com/" target="_blank">
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                                <path fill="currentColor"
+                                    d="M5.884 18.653c-.3-.2-.558-.455-.86-.816a51 51 0 0 1-.466-.579c-.463-.575-.755-.841-1.056-.95a1 1 0 1 1 .675-1.882c.752.27 1.261.735 1.947 1.588c-.094-.117.34.427.433.539c.19.227.33.365.44.438c.204.137.588.196 1.15.14c.024-.382.094-.753.202-1.095c-2.968-.726-4.648-2.64-4.648-6.396c0-1.24.37-2.356 1.058-3.292c-.218-.894-.185-1.975.302-3.192a1 1 0 0 1 .63-.582c.081-.024.127-.035.208-.047c.803-.124 1.937.17 3.415 1.096a11.7 11.7 0 0 1 2.687-.308c.912 0 1.819.104 2.684.308c1.477-.933 2.614-1.227 3.422-1.096q.128.02.218.05a1 1 0 0 1 .616.58c.487 1.216.52 2.296.302 3.19c.691.936 1.058 2.045 1.058 3.293c0 3.757-1.674 5.665-4.642 6.392c.125.415.19.878.19 1.38c0 .665-.002 1.299-.007 2.01c0 .19-.002.394-.005.706a1 1 0 0 1-.018 1.958c-1.14.227-1.984-.532-1.984-1.525l.002-.447l.005-.705c.005-.707.008-1.337.008-1.997c0-.697-.184-1.152-.426-1.361c-.661-.57-.326-1.654.541-1.751c2.966-.333 4.336-1.482 4.336-4.66c0-.955-.312-1.744-.913-2.404A1 1 0 0 1 17.2 6.19c.166-.414.236-.957.095-1.614l-.01.003c-.491.139-1.11.44-1.858.949a1 1 0 0 1-.833.135a9.6 9.6 0 0 0-2.592-.349c-.89 0-1.772.118-2.592.35a1 1 0 0 1-.829-.134c-.753-.507-1.374-.807-1.87-.947c-.143.653-.072 1.194.093 1.607a1 1 0 0 1-.189 1.045c-.597.655-.913 1.458-.913 2.404c0 3.172 1.371 4.328 4.322 4.66c.865.097 1.202 1.177.545 1.748c-.193.168-.43.732-.43 1.364v3.15c0 .985-.834 1.725-1.96 1.528a1 1 0 0 1-.04-1.962v-.99c-.91.061-1.661-.088-2.254-.485" />
+                            </svg>
+                        </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="box p-8">
+                    <p class="uppercase text-2xl my-4">help</p>
+                    <ul>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Customer Support</a></li>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Delivery Details</a></li>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Terms & Conditions</a></li>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="box p-8">
+                    <p class="uppercase text-2xl my-4">faq </p>
+                    <ul>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Account</a></li>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Manage Deliveries</a></li>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Orders</a></li>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Payments</a></li>
+                    </ul>
+                </div>
+                <div class="box p-8">
+                    <p class="uppercase text-2xl my-4">resources</p>
+                    <ul>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Free eBooks</a></li>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Development Tutorial</a></li>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">How to - Blog</a></li>
+                        <li class="mt-4"><a href="#" class="text-gray-500 ">Youtube playlist</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="holl  justify-between flex-col  lg:grid grid-cols-2 ">
+                <div class="text my-4">
+                    <p class="text-gray-500"> Shop.co &copy; 2000-2023, All Right Reserved</p>
+                </div>
+                <div class="icons flex gap-4 ">
+                    <div class="px-2 my-4 flex justify-center items-center rounded-2xl bg-[#eee]"><img
+                            src="Visa(1).png" alt=""></div>
+                    <div class="px-2 my-4 flex justify-center items-center rounded-2xl bg-[#eee]"><img
+                            src="Mastercard.png" alt=""></div>
+                    <div class="px-2 my-4 flex justify-center items-center rounded-2xl bg-[#eee]"><img src="Paypal.png"
+                            alt=""></div>
+                    <div class="px-2 my-4 flex justify-center items-center rounded-2xl bg-[#eee]"><img src=" Pay.png"
+                            alt=""></div>
+                    <div class="px-2 my-4 flex justify-center items-center rounded-2xl bg-[#eee]"><img src="Badge.png"
+                            alt=""></div>
+                </div>
+            </div>
+        </footer>
+        <!-- End Footer  -->
+
+
+
+
+
+  
+   
+  
+     <script>
+
+        const userButton = document.getElementById('userButton');
+        const loginModal = document.getElementById('loginModal');
+        const closeModal = document.getElementById('closeModal');
+
+        userButton.addEventListener('click', () => {
+            loginModal.classList.remove('hidden');
+        });
+
+        closeModal.addEventListener('click', () => {
+            loginModal.classList.add('hidden');
+        });
+
+       
+        loginModal.addEventListener('click', (e) => {
+            if (e.target === loginModal) {
+                loginModal.classList.add('hidden');
+            }
+        });
+    </script>
+  <script >
+         
+        function initMenu() {
+            const hamburgerButton = document.getElementById('hamburgerButton');
+            const mobileMenu = document.getElementById('mobileMenu');
+            
+            if (!hamburgerButton || !mobileMenu) {
+                console.error('العناصر غير موجودة! تأكد من:');
+                console.log('1- أن الـ IDs مطابقة تماماً');
+                console.log('2- أن العناصر موجودة في الـ HTML');
+                console.log('3- أن السكريبت يعمل بعد تحميل العناصر');
+return;
+            }
+            
+            hamburgerButton.addEventListener('click', function(e) {
+                e.stopPropagation();
+                mobileMenu.classList.toggle('hidden');
+                hamburgerButton.innerHTML = mobileMenu.classList.contains('hidden') 
+                    ? ' <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" /> </svg>' 
+                    : ' <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" /> </svg>' ;
+            });
+            
+            document.addEventListener('click', function(e) {
+                if (!mobileMenu.contains(e.target) && e.target !== hamburgerButton) {
+                    mobileMenu.classList.add('hidden');
+                    hamburgerButton.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" /> </svg>';
+                }
+            });
+        }
+        
+        // ننتظر تحميل الصفحة بالكامل
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initMenu);
+        } else {
+            initMenu();
+        }
+    
+        </script>
+</body>
+
+</html>
